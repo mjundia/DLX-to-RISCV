@@ -1,0 +1,64 @@
+=== build ===
+  ok   assembler.exe, sim.exe and tb_dump built
+=== selftest ===
+  ok   selftest : all 32 registers identical
+  ok   selftest : memory identical (4081 words)
+  ok   selftest : cycle count identical (997)
+  ok   selftest : PC identical (215)
+  ok   selftest : LED identical (0x0000600D)
+=== sieve ===
+  ok   sieve : all 32 registers identical
+  ok   sieve : memory identical (4081 words)
+  ok   sieve : cycle count identical (100035)
+  ok   sieve : PC identical (53)
+  ok   sieve : LED identical (0x000003E5)
+=== random 1 ===
+  ok   random 1 : all 32 registers identical
+  ok   random 1 : memory identical (831 words)
+  ok   random 1 : cycle count identical (1571)
+  ok   random 1 : PC identical (311)
+  ok   random 1 : LED identical (0x00000000)
+=== random 2 ===
+  ok   random 2 : all 32 registers identical
+  ok   random 2 : memory identical (804 words)
+  ok   random 2 : cycle count identical (1570)
+  ok   random 2 : PC identical (311)
+  ok   random 2 : LED identical (0x00000000)
+=== random 3 ===
+  ok   random 3 : all 32 registers identical
+  ok   random 3 : memory identical (829 words)
+  ok   random 3 : cycle count identical (1570)
+  ok   random 3 : PC identical (311)
+  ok   random 3 : LED identical (0x00000000)
+=== random 4 ===
+  ok   random 4 : all 32 registers identical
+  ok   random 4 : memory identical (832 words)
+  ok   random 4 : cycle count identical (1568)
+  ok   random 4 : PC identical (311)
+  ok   random 4 : LED identical (0x00000000)
+=== random 5 ===
+  ok   random 5 : all 32 registers identical
+  ok   random 5 : memory identical (814 words)
+  ok   random 5 : cycle count identical (1572)
+  ok   random 5 : PC identical (311)
+  ok   random 5 : LED identical (0x00000000)
+=== random 6 ===
+  ok   random 6 : all 32 registers identical
+  ok   random 6 : memory identical (827 words)
+  ok   random 6 : cycle count identical (1569)
+  ok   random 6 : PC identical (311)
+  ok   random 6 : LED identical (0x00000000)
+=== random 7 ===
+  ok   random 7 : all 32 registers identical
+  ok   random 7 : memory identical (824 words)
+  ok   random 7 : cycle count identical (1563)
+  ok   random 7 : PC identical (311)
+  ok   random 7 : LED identical (0x00000000)
+=== random 8 ===
+  ok   random 8 : all 32 registers identical
+  ok   random 8 : memory identical (829 words)
+  ok   random 8 : cycle count identical (1566)
+  ok   random 8 : PC identical (311)
+  ok   random 8 : LED identical (0x00000000)
+
+C SIMULATOR AND RTL IDENTICAL ON ALL 10 PROGRAMS

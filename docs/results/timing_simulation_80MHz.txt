@@ -1,0 +1,11 @@
+Timing simulation at 80 MHz (Vivado 2023.2 simulator), 30-31 Dec 2026
+Design: top_cmoda7 after place and route, slow-corner delays, 12.5 ns clock
+Testbench: tb_cmoda7_pins. Program: selftest, started with BTN1.
+Checks LD1 (pass) and the UART reports, before and after a BTN0 reset.
+
+=== tb_cmoda7_pins (pins only) ===
+  run 1: LD1 on 1001 cycles after BTN1
+  run 2: LD1 on 1001 cycles after BTN1
+--- tb_cmoda7_pins: 2252 checks, 0 failures, 2090 characters ---
+*** tb_cmoda7_pins PASSED ***
+timing violations: 0
