@@ -48,8 +48,7 @@ The board runs at 12 MHz. The 80 MHz result comes from Vivado's timing analysis 
 | `assembler/` | our assembler and the two assembly programs |
 | `sim/` | our C simulator |
 | `app/` | RESA_RISCV, a window for the assembler, the simulator and the board |
-| `fpga/` | `cmoda7.xdc`: the board pins and the clock |
-| `bit_file_selftest/`, `bit_file_sieve/` | ready files to load on the board |
+| `fpga/` | `cmoda7.xdc`: the board pins and the clock. `selftest.bit`, `sieve.bit`: ready files to load on the board |
 | `scripts/` | commands that run the tests and the builds |
 | `docs/` | the ATP document, the project book, the presentation, and the test results in `docs/results/` |
 
@@ -140,7 +139,7 @@ The warning `$readmemb ... Not enough words` is normal: the programs are shorter
 The program is stored inside the bit file, so each program has its own bit file.
 
 1. Connect the board with a micro-USB cable.
-2. In Vivado: Open Hardware Manager, Open Target, Auto Connect, Program Device. Choose `selftest.bit` or `sieve.bit`.
+2. In Vivado: Open Hardware Manager, Open Target, Auto Connect, Program Device. Choose `selftest.bit` or `sieve.bit` from `fpga/`.
 3. Open RESA_RISCV, screen 3. Open the matching `.mem` file, choose the board's COM port and press Connect.
 4. Press BTN1 on the board.
 
